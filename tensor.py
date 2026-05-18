@@ -288,3 +288,4 @@ def zeros(shape):
 
 def randn(shape):
     return Tensor(np.random.randn(*shape))
+ 
